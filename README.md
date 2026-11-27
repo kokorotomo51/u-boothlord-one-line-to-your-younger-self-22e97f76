@@ -8,7 +8,7 @@ An entry for the [One Line to Your Younger Self](https://make.fun/bounty/u-booth
 
 ## The line
 
-The program builds one sentence out of three spoken fragments — the habit of saving the good plates, the turn where the company never arrives, and the sting of eating alone off the chipped ones. It speaks straight to the younger self, in an ordinary voice, and lets the single domestic image carry the whole weight, with nothing explained and no second sentence to lean on.
+Three fragments make the sentence: the good plates held back for visitors, the visitors who never arrive, and the solitary meals eaten off the chipped ones. It is spoken to the younger self face to face, in plain everyday language, trusting one household image to do all the work — no preamble, no moral, and no second sentence stepping in to explain it.
 
 ## Run
 
