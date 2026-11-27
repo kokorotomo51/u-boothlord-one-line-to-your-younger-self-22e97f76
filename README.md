@@ -8,7 +8,7 @@ An entry for the [One Line to Your Younger Self](https://make.fun/bounty/u-booth
 
 ## The line
 
-The program assembles one sentence in three beats — a habit, a turn, and a sting — built around a single domestic image: the good plates saved for company that never arrives. It is addressed directly to the younger self, in a real voice, with no explanation and no second sentence doing the work.
+The program builds one sentence out of three spoken fragments — the habit of saving the good plates, the turn where the company never arrives, and the sting of eating alone off the chipped ones. It speaks straight to the younger self, in an ordinary voice, and lets the single domestic image carry the whole weight, with nothing explained and no second sentence to lean on.
 
 ## Run
 
